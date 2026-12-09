@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Storage</title>
+      <link rel="stylesheet" href="estilo.css">
+        <script src="webstorage.js"></script>
+</head>
+<body>
+    <div class="container">
+    <h1>Web Storage Exemplo</h1>
+    <form id="teste">
+    <label>Digite seu nome:</label>
+    <input type="text" id="nome">
+    <br>
+    <button onclick="salvarNome()">Enviar</button>
+    </form>
+    </div>
+    <script>function salvarNome(){ 
+        let nome= document.getElementById('nome').value 
+        localStorage.setItem('nomeUsuario', nome); }
+        </script>
+</body>
+</html>
